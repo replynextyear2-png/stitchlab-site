@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Photo to Cross Stitch Pattern App for iPhone &amp; iPad | Stitch Lab</title>
+<meta name="description" content="Turn a photo into a custom DMC cross-stitch pattern on iPhone or iPad. Photo check, three versions with skein counts, a printable PDF and a stitch tracker. First pattern free.">
+<link rel="canonical" href="https://mystitchlab.com/">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#F6F2EA">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/img/icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" as="image" href="/img/hero-photo-to-pattern.jpg" fetchpriority="high">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Stitch Lab">
+<meta property="og:url" content="https://mystitchlab.com/">
+<meta property="og:title" content="Stitch Lab: turn a photo into a cross-stitch pattern">
+<meta property="og:description" content="Faces stay faces. A photo check, three versions with real skein counts, a printable PDF and a stitch tracker. iPhone and iPad. First pattern free.">
+<meta property="og:image" content="https://mystitchlab.com/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A smiling woman's photo next to the cross-stitch pattern Stitch Lab made from it.">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Stitch Lab: turn a photo into a cross-stitch pattern">
+<meta name="twitter:description" content="Faces stay faces. Photo check, three versions, real skein counts, printable PDF and a stitch tracker. First pattern free.">
+<meta name="twitter:image" content="https://mystitchlab.com/img/og-image.jpg">
+<meta name="twitter:image:alt" content="A smiling woman's photo next to the cross-stitch pattern Stitch Lab made from it.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MobileApplication",
+      "@id": "https://mystitchlab.com/#app",
+      "name": "Stitch Lab: Photo Cross Stitch",
+      "alternateName": "Stitch Lab",
+      "description": "Turn a photo into a DMC cross-stitch pattern on iPhone and iPad: a photo check, three versions with skein counts, difficulty and hours, a printable PDF and a stitch tracker.",
+      "operatingSystem": "iOS 18.0 or later, iPadOS 18.0 or later",
+      "applicationCategory": "LifestyleApplication",
+      "applicationSubCategory": "Cross-stitch pattern maker",
+      "url": "https://mystitchlab.com/",
+      "image": "https://mystitchlab.com/img/og-image.jpg",
+      "screenshot": [
+        "https://mystitchlab.com/img/photo-check.jpg",
+        "https://mystitchlab.com/img/three-versions.jpg",
+        "https://mystitchlab.com/img/chart-threads-pdf.jpg",
+        "https://mystitchlab.com/img/stitch-tracker.jpg"
+      ],
+      "featureList": [
+        "Photo check before you stitch",
+        "Three versions: More Detail, Balanced, Simpler",
+        "DMC thread list with skein counts",
+        "Printable PDF on US Letter or A4",
+        "Stitch tracker with backstitch and Apple Pencil support"
+      ],
+      "inLanguage": "en",
+      "author": { "@type": "Person", "name": "Vadym Liashchevskyi" },
+      "publisher": { "@type": "Person", "name": "Vadym Liashchevskyi" }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://mystitchlab.com/#website",
+      "url": "https://mystitchlab.com/",
+      "name": "Stitch Lab",
+      "inLanguage": "en"
+    }
+  ]
+}
+</script>
+<style>
+:root{--linen:#F6F2EA;--card:#FFFDF9;--indigo:#3A4F9A;--indigo-dark:#2C3D80;--ink:#24211D;--muted:#625A50;--rule:#DCD4C6;--weave:#8A7A62;
+--serif:"New York","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+*{box-sizing:border-box}
+html{background:var(--linen);-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;color:var(--ink);font:18px/1.55 var(--sans);
+background-color:var(--linen);background-image:linear-gradient(rgba(138,122,98,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(138,122,98,.06) 1px,transparent 1px);background-size:6px 6px}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--indigo);text-underline-offset:2px}
+a:hover{color:var(--indigo-dark)}
+:focus-visible{outline:3px solid var(--indigo);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--card);padding:8px 14px;border-radius:8px;z-index:10}
+.skip:focus{left:12px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--serif);line-height:1.15;margin:0 0 .45em;letter-spacing:-.01em;text-wrap:balance}
+.pic{border-radius:20px;border:1px solid var(--rule);box-shadow:0 10px 30px rgba(60,45,25,.10)}
+h1{font-size:clamp(34px,6vw,56px)}
+h1 em,h2 em{font-style:normal;color:var(--indigo)}
+h2{font-size:clamp(27px,3.8vw,38px)}
+h3{font-size:21px;line-height:1.25}
+p{margin:0 0 1em}
+.lead{font-size:clamp(18px,2.2vw,21px);color:var(--muted);max-width:33em}
+.small{font-size:15px;color:var(--muted)}
+
+/* header */
+header.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0}
+.brand{font:700 22px var(--serif);color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:10px}
+.brand img{width:36px;height:36px;border-radius:9px}
+nav{display:flex;align-items:center;gap:20px;font-size:15px}
+nav a{text-decoration:none;color:var(--muted)}
+nav a:hover{color:var(--indigo)}
+
+.store{display:inline-flex;flex-direction:column;justify-content:center;min-height:52px;padding:8px 22px;border-radius:12px;background:#000;color:#fff;text-decoration:none;line-height:1.2}
+.store b{font-size:19px;font-weight:600}
+.store small{font-size:12px;opacity:.85}
+.store.is-placeholder{cursor:default}
+.cta{margin:22px 0 10px}
+.cta-note{font-size:15px;color:var(--muted);margin:0}
+.cta-note span{white-space:nowrap}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;padding:20px 0 40px}
+.hero-art{max-width:440px;justify-self:center;width:100%}
+.hero-art figcaption{font-size:13px;color:var(--muted);text-align:center;margin-top:6px}
+
+/* trust strip */
+.facts{list-style:none;margin:0;padding:18px 0;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.facts li{display:flex;gap:10px;align-items:flex-start;font-size:15px;line-height:1.35}
+.facts svg{flex:none;width:22px;height:22px;margin-top:1px}
+.facts strong{display:block;font-size:16px}
+
+section{padding:64px 0 8px}
+.center{text-align:center}
+.center .lead{margin-left:auto;margin-right:auto}
+
+/* steps */
+.steps{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:s}
+.card{background:var(--card);border:1px solid var(--rule);border-radius:18px;padding:24px}
+.steps li{counter-increment:s}
+.steps h3::before{content:counter(s);display:inline-flex;width:32px;height:32px;border-radius:50%;background:var(--indigo);color:#fff;font:600 16px var(--sans);align-items:center;justify-content:center;margin-right:10px;vertical-align:3px}
+.steps p{margin:0;color:var(--muted)}
+
+/* feature rows */
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;padding:40px 0}
+.feature + .feature{border-top:1px solid var(--rule)}
+.feature .shot{max-width:360px;justify-self:center;width:100%}
+.feature:nth-of-type(even) .shot{order:-1}
+.feature ul{padding-left:1.1em;margin:0 0 1em}
+.feature li{margin:.3em 0}
+.kicker{font:600 14px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--indigo);margin-bottom:.5em}
+
+/* subjects */
+.subjects{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.ideas{list-style:none;padding:0;margin:0 0 1em;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ideas li{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:12px 14px;font-size:16px;line-height:1.35}
+.ideas strong{display:block}
+
+/* what you get */
+.get{display:grid;grid-template-columns:repeat(2,1fr);gap:10px 28px;list-style:none;padding:0;margin:24px 0 0}
+.get li{position:relative;padding-left:32px}
+.get li::before{content:"";position:absolute;left:0;top:.2em;width:20px;height:20px;border-radius:50%;background:var(--indigo) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3.2 3L15 6.5' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/20px no-repeat}
+
+/* promise */
+.promise{background:var(--card);border:1px solid var(--rule);border-radius:24px;padding:36px;display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:28px}
+.promise h3{font-size:20px}
+.promise p{margin:0;color:var(--muted);font-size:16px}
+
+/* faq */
+.faq{max-width:780px;margin:28px auto 0}
+details{background:var(--card);border:1px solid var(--rule);border-radius:14px;margin-bottom:10px}
+summary{font-weight:600;cursor:pointer;padding:16px 46px 16px 18px;list-style:none;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:18px;top:12px;font:400 26px/1 var(--sans);color:var(--indigo)}
+details[open] summary::after{content:"\2212"}
+details p{margin:0;padding:0 18px 16px}
+
+/* final cta */
+.final{background:var(--indigo);color:#fff;border-radius:28px;padding:48px 28px;text-align:center;margin:64px 0 8px}
+.final h2{color:#fff}
+.final p{color:#E4E8F6;max-width:34em;margin:0 auto 1em}
+.final .store{background:#000}
+.final .cta-note{color:#E4E8F6}
+
+footer{border-top:1px solid var(--rule);margin-top:48px;padding:26px 0 40px;font-size:14px;color:var(--muted)}
+footer p{margin:.45em 0}
+footer .links{display:flex;flex-wrap:wrap;gap:6px 18px}
+
+@media (max-width:900px){
+  .facts{grid-template-columns:1fr 1fr}
+  .promise{grid-template-columns:1fr;padding:26px}
+}
+@media (max-width:760px){
+  body{font-size:17px}
+  nav .hide-s{display:none}
+  .hero{grid-template-columns:1fr;gap:20px;padding-top:4px}
+  .hero-art{max-width:400px}
+  .steps,.feature,.subjects,.get{grid-template-columns:1fr}
+  .feature{gap:22px;padding:32px 0}
+  .feature .shot{max-width:300px;order:0}
+  .feature:nth-of-type(even) .shot{order:0}
+  .ideas{grid-template-columns:1fr 1fr}
+  section{padding-top:48px}
+  .final{border-radius:20px;padding:36px 20px}
+}
+@media (max-width:420px){.ideas{grid-template-columns:1fr}.facts{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+<header class="top">
+  <a class="brand" href="/"><img src="/img/icon-192.png" width="36" height="36" alt="">Stitch Lab</a>
+  <nav aria-label="Main">
+    <a class="hide-s" href="#how">How it works</a>
+    <a class="hide-s" href="#pets">People &amp; pets</a>
+    <a href="#faq">FAQ</a>
+    <a href="/support">Support</a>
+  </nav>
+</header>
+
+<main id="main">
+<section class="hero" aria-labelledby="hero-title" style="padding-top:12px">
+  <div>
+    <h1 id="hero-title">Turn a photo into a cross-stitch pattern where <em>faces stay faces</em></h1>
+    <p class="lead">Pick a photo of someone you love. Stitch Lab checks it first, frames the pattern on the face and gives you DMC threads, real skein counts and a printable PDF. Your first pattern is free.</p>
+    <div class="cta">
+      <span class="store is-placeholder" data-placeholder="app-store-badge" role="img" aria-label="Coming soon to the App Store"><small>Coming soon to the</small><b>App Store</b></span>
+    </div>
+    <p class="cta-note"><span>iPhone and iPad</span> · <span>First pattern free</span> · <span>Pay once, no subscription</span></p>
+  </div>
+  <figure class="hero-art" style="margin:0">
+    <img class="pic" src="/img/hero-photo-to-pattern.jpg" width="720" height="1145" fetchpriority="high" decoding="async"
+      alt="A photo of a smiling woman with long brown hair, and the cross-stitch pattern Stitch Lab made from it. Her eyes and smile are clear in the stitches.">
+    <figcaption>A real result from the app. Sample photo of a fictional person.</figcaption>
+  </figure>
+</section>
+
+<ul class="facts" aria-label="At a glance">
+  <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3" fill="none" stroke="#3A4F9A" stroke-width="2"/><path d="M10 18h4" stroke="#3A4F9A" stroke-width="2" stroke-linecap="round"/></svg><span><strong>Made on your device</strong>Photos are never uploaded</span></li>
+  <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" stroke="#3A4F9A" stroke-width="2.6" stroke-linecap="round"/></svg><span><strong>DMC threads</strong>Numbers, names and skeins</span></li>
+  <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z" fill="none" stroke="#3A4F9A" stroke-width="2" stroke-linejoin="round"/><path d="M9 12h7M9 16h7" stroke="#3A4F9A" stroke-width="2" stroke-linecap="round"/></svg><span><strong>Printable PDF</strong>US Letter or A4</span></li>
+  <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="#3A4F9A" stroke-width="2"/><path d="M8 12.5l2.8 2.6L16 9.5" fill="none" stroke="#3A4F9A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>No account, no ads</strong>One purchase unlocks it all</span></li>
+</ul>
+
+<section id="how" class="center" aria-labelledby="how-title">
+  <h2 id="how-title">How to make a cross-stitch pattern from a photo</h2>
+  <p class="lead">Three steps, a few minutes, no design skills.</p>
+  <ol class="steps" style="text-align:left">
+    <li class="card"><h3>Pick a photo</h3><p>Choose any photo from your library. Stitch Lab finds the people in it and frames the pattern on them.</p></li>
+    <li class="card"><h3>Check and choose</h3><p>The photo check tells you in plain words what to expect. Then compare three versions with colors, skeins, difficulty and hours.</p></li>
+    <li class="card"><h3>Print and stitch</h3><p>Get the chart, the DMC shopping list and a printable PDF. Mark your stitches in the tracker as you go.</p></li>
+  </ol>
+</section>
+
+<section id="pets" aria-labelledby="pets-title">
+  <div class="subjects">
+    <div>
+      <h2 id="pets-title">Custom cross-stitch patterns of <em>people, pets and places</em></h2>
+      <p class="lead">The photos that matter most make the best patterns. Stitch them for yourself or as a gift no shop can sell.</p>
+      <ul class="ideas">
+        <li><strong>Pet portraits</strong>A dog, a cat, or a pet you miss</li>
+        <li><strong>Family</strong>Children, grandchildren, parents</li>
+        <li><strong>Weddings</strong>The couple, for an anniversary</li>
+        <li><strong>Places</strong>A home, a trip, a sunset</li>
+      </ul>
+      <p class="small">Best results: one or two faces large in the frame, even light and a simple background. The photo check tells you if a photo needs a different size.</p>
+    </div>
+    <img class="pic" src="/img/people-pets-places.jpg" width="720" height="1025" loading="lazy" decoding="async"
+      alt="Four cross-stitch patterns made with Stitch Lab: a sunset over the sea, a smiling woman, a calico cat and a boxer dog.">
+  </div>
+</section>
+
+<section aria-label="Features" style="padding-top:40px">
+  <div class="feature">
+    <div>
+      <p class="kicker">Photo check</p>
+      <h2>Know what to expect <em>before you buy thread</em></h2>
+      <p>Is the face too small for this size? Is the photo too busy, too dark or not sharp enough? The photo check tells you in plain words. If another width would work better, one tap applies it.</p>
+      <p class="small">The app frames the pattern on faces and keeps eyes and lips sharp when it tidies the chart. It can add fine lash and mouth lines in backstitch.</p>
+    </div>
+    <img class="shot pic" src="/img/photo-check.jpg" width="600" height="940" loading="lazy" decoding="async"
+      alt="The Photo Check screen: 120 stitches wide, up to 30 colors. Green checks say the photo complexity is fine and the smallest face is 49 stitches wide.">
+  </div>
+
+  <div class="feature">
+    <div>
+      <p class="kicker">Three versions</p>
+      <h2>Pick the pattern you’ll love, <em>with real numbers</em></h2>
+      <p>See More Detail, Balanced and Simpler side by side. Each one shows how many colors it uses, how many skeins to buy, how hard it is to stitch and roughly how many hours it takes.</p>
+      <p class="small">Each version also shows its size in stitches and the finished size on 14-count Aida.</p>
+    </div>
+    <img class="shot pic" src="/img/three-versions.jpg" width="600" height="940" loading="lazy" decoding="async"
+      alt="The Choose a Variant screen with a boxer dog pattern, Balanced version: 30 colors, 35 skeins to buy, easy difficulty, 180 to 360 hours, 120 by 180 stitches.">
+  </div>
+
+  <div class="feature">
+    <div>
+      <p class="kicker">Chart, threads, PDF</p>
+      <h2>An honest shopping list and a PDF <em>like a shop-bought chart</em></h2>
+      <p>Every thread is a DMC number with its name and a skein count you can trust: about 1,360 stitches per skein with a 15% reserve, rounded up.</p>
+      <ul>
+        <li>Cover, thread key, shopping list and a how-to page</li>
+        <li>Chart pages in symbols and in color, bold lines every 10 stitches</li>
+        <li>US Letter or A4, plus a symbols-only PDF for chart-reading apps</li>
+      </ul>
+    </div>
+    <img class="shot pic" src="/img/chart-threads-pdf.jpg" width="600" height="990" loading="lazy" decoding="async"
+      alt="The pattern chart with symbols on an iPhone, next to printed PDF pages: a calico cat cover and a shopping list of 27 DMC colors and 33 skeins.">
+  </div>
+
+  <div class="feature">
+    <div>
+      <p class="kicker">Stitch tracker</p>
+      <h2>Mark every stitch <em>and never lose your place</em></h2>
+      <ul>
+        <li>Mark stitches with Tap, Brush, Area or Fill</li>
+        <li>Row and column numbers stay in view at any zoom</li>
+        <li>Tap a color to see only its stitches</li>
+        <li>Draw backstitch lines that snap to the holes</li>
+        <li>Apple Pencil on iPad: the Pencil marks, your finger moves the chart</li>
+        <li>Automatic backups and Recently Deleted</li>
+      </ul>
+    </div>
+    <img class="shot pic" src="/img/stitch-tracker.jpg" width="600" height="967" loading="lazy" decoding="async"
+      alt="The stitch tracker: 5,200 of 9,480 stitches done, 54 percent. Finished rows are green, row and column numbers along the edges, DMC thread buttons and the Tap, Brush, Area and Fill tools below.">
+  </div>
+</section>
+
+
+<section class="center" aria-labelledby="get-title">
+  <h2 id="get-title">What’s in a Stitch Lab pattern</h2>
+  <ul class="get" style="text-align:left;max-width:860px;margin-left:auto;margin-right:auto">
+    <li>A chart in symbols and in color</li>
+    <li>DMC thread numbers and names</li>
+    <li>Skeins to buy, with a 15% reserve</li>
+    <li>Finished size on 14-count Aida, and other counts in the PDF</li>
+    <li>Difficulty and an estimate of stitching hours</li>
+    <li>A printable PDF on US Letter or A4</li>
+    <li>A stitch tracker with automatic backups</li>
+    <li>A picture card to share your progress</li>
+  </ul>
+  <p class="small" style="margin-top:18px">The tracker and the PDF are free for your first pattern. After that they come with Stitch Lab Full.</p>
+</section>
+
+<section aria-labelledby="promise-title">
+  <h2 id="promise-title" class="center">Pay once. <em>Your photos stay yours.</em></h2>
+  <div class="promise">
+    <div><h3>First pattern free</h3><p>Your first own pattern is completely free, with the tracker and the PDF. The sample photos are free to try too.</p></div>
+    <div><h3>One purchase, no subscription</h3><p>After that, one in-app purchase unlocks the tracker and PDF for all new patterns. Family Sharing included. Your projects and backups are always free.</p></div>
+    <div><h3>Private by design</h3><p>Patterns are made on your iPhone or iPad. Your photos never leave it. No account, no analytics, no ads.</p></div>
+  </div>
+</section>
+
+<section id="faq" aria-labelledby="faq-title">
+  <h2 id="faq-title" class="center">Questions</h2>
+  <div class="faq">
+    <details><summary>Is it really free to try?</summary><p>Yes. Downloading, the sample photos, the photo check, the three versions and the chart on screen are free. Your first own pattern is free in full, tracker and PDF included.</p></details>
+    <details><summary>Is it a subscription?</summary><p>No. Stitch Lab Full is a one-time in-app purchase. The App Store shows the price in your currency before you buy. Projects you already have, your progress and your backups are always free.</p></details>
+    <details><summary>Do my photos get uploaded?</summary><p>No. Everything happens on your iPhone or iPad. There is no account, and the app collects no data. Read the <a href="/privacy">Privacy Policy</a>.</p></details>
+    <details><summary>Which photos work best?</summary><p>Faces large in the frame, even daylight and a simple background. Small faces lose their features, and a busy background turns into many single stitches. The photo check tells you what to change before you start.</p></details>
+    <details><summary>How big will my pattern be?</summary><p>The default is 120 stitches wide, about 8.6 in (22 cm) on 14-count Aida. Choose 150 or 200 for group photos and fine detail, or 80 for a simple subject.</p></details>
+    <details><summary>Which threads and fabric does it use?</summary><p>DMC stranded cotton, with thread numbers and names in the shopping list. Sizes on screen are for 14-count Aida; the PDF lists the size on other fabric counts.</p></details>
+    <details><summary>Can I use the pattern in another chart app?</summary><p>Yes. Besides the printable PDF, there is a symbols-only PDF made for importing into chart-reading apps.</p></details>
+    <details><summary>Does it work on iPad? On Android?</summary><p>It works on iPhone and iPad with iOS 18 or later, including Apple Pencil in the tracker. There is no Android version.</p></details>
+    <details><summary>Can I move a project to a new phone?</summary><p>Yes. Share a .stitchlab project file and open it on the other device. <a href="/support#moving">Here’s how</a>.</p></details>
+  </div>
+  <p class="small center" style="margin-top:14px">More answers on the <a href="/support">support page</a>.</p>
+</section>
+
+<section class="final" aria-labelledby="final-title">
+  <h2 id="final-title">Make your first pattern free</h2>
+  <p>Choose a photo you love and see it as a pattern in minutes.</p>
+  <div class="cta">
+    <span class="store is-placeholder" data-placeholder="app-store-badge" role="img" aria-label="Coming soon to the App Store"><small>Coming soon to the</small><b>App Store</b></span>
+  </div>
+  <p class="cta-note"><span>iPhone and iPad</span> · <span>No account</span> · <span>No subscription</span></p>
+</section>
+</main>
+
+<footer>
+  <p class="links"><a href="mailto:support@mystitchlab.com">support@mystitchlab.com</a><a href="/support">Support &amp; FAQ</a><a href="/privacy">Privacy Policy</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a></p>
+  <p>© 2026 Vadym Liashchevskyi · Türkiye</p>
+  <p>Example photos: a fictional portrait, a boxer dog (Mostafameraji, CC0) and a misty sunrise (Kelly Sikkema, CC0) from Wikimedia Commons, and the developer’s own cat. This site uses no cookies and no tracking.</p>
+  <p>DMC is a trademark of DMC. Stitch Lab is not affiliated with or endorsed by DMC. Apple, the Apple logo, iPhone, iPad and Apple Pencil are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc.</p>
+</footer>
+</div>
+</body>
+</html>
