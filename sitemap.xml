@@ -1,6 +1,165 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://mystitchlab.com/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://mystitchlab.com/support</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://mystitchlab.com/privacy</loc><lastmod>2026-12-15</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://mystitchlab.com/</loc><lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mystitchlab.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mystitchlab.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mystitchlab.com/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://mystitchlab.com/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mystitchlab.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mystitchlab.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mystitchlab.com/"/>
+  </url>
+  <url><loc>https://mystitchlab.com/es/</loc><lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mystitchlab.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mystitchlab.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mystitchlab.com/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://mystitchlab.com/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mystitchlab.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mystitchlab.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mystitchlab.com/"/>
+  </url>
+  <url><loc>https://mystitchlab.com/pt-br/</loc><lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mystitchlab.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mystitchlab.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mystitchlab.com/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://mystitchlab.com/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mystitchlab.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mystitchlab.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mystitchlab.com/"/>
+  </url>
+  <url><loc>https://mystitchlab.com/uk/</loc><lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mystitchlab.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mystitchlab.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mystitchlab.com/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://mystitchlab.com/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mystitchlab.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mystitchlab.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mystitchlab.com/"/>
+  </url>
+  <url><loc>https://mystitchlab.com/ru/</loc><lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mystitchlab.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mystitchlab.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mystitchlab.com/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://mystitchlab.com/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mystitchlab.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mystitchlab.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mystitchlab.com/"/>
+  </url>
+  <url><loc>https://mystitchlab.com/de/</loc><lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mystitchlab.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mystitchlab.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mystitchlab.com/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://mystitchlab.com/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mystitchlab.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mystitchlab.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mystitchlab.com/"/>
+  </url>
+  <url><loc>https://mystitchlab.com/support</loc><lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mystitchlab.com/support"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mystitchlab.com/es/support"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mystitchlab.com/pt-br/support"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://mystitchlab.com/uk/support"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mystitchlab.com/ru/support"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mystitchlab.com/de/support"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mystitchlab.com/support"/>
+  </url>
+  <url><loc>https://mystitchlab.com/es/support</loc><lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mystitchlab.com/support"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mystitchlab.com/es/support"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mystitchlab.com/pt-br/support"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://mystitchlab.com/uk/support"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mystitchlab.com/ru/support"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mystitchlab.com/de/support"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mystitchlab.com/support"/>
+  </url>
+  <url><loc>https://mystitchlab.com/pt-br/support</loc><lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mystitchlab.com/support"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mystitchlab.com/es/support"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mystitchlab.com/pt-br/support"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://mystitchlab.com/uk/support"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mystitchlab.com/ru/support"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mystitchlab.com/de/support"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mystitchlab.com/support"/>
+  </url>
+  <url><loc>https://mystitchlab.com/uk/support</loc><lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mystitchlab.com/support"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mystitchlab.com/es/support"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mystitchlab.com/pt-br/support"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://mystitchlab.com/uk/support"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mystitchlab.com/ru/support"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mystitchlab.com/de/support"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mystitchlab.com/support"/>
+  </url>
+  <url><loc>https://mystitchlab.com/ru/support</loc><lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mystitchlab.com/support"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mystitchlab.com/es/support"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mystitchlab.com/pt-br/support"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://mystitchlab.com/uk/support"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mystitchlab.com/ru/support"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mystitchlab.com/de/support"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mystitchlab.com/support"/>
+  </url>
+  <url><loc>https://mystitchlab.com/de/support</loc><lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mystitchlab.com/support"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mystitchlab.com/es/support"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mystitchlab.com/pt-br/support"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://mystitchlab.com/uk/support"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mystitchlab.com/ru/support"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mystitchlab.com/de/support"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mystitchlab.com/support"/>
+  </url>
+  <url><loc>https://mystitchlab.com/privacy</loc><lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mystitchlab.com/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mystitchlab.com/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mystitchlab.com/pt-br/privacy"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://mystitchlab.com/uk/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mystitchlab.com/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mystitchlab.com/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mystitchlab.com/privacy"/>
+  </url>
+  <url><loc>https://mystitchlab.com/es/privacy</loc><lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mystitchlab.com/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mystitchlab.com/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mystitchlab.com/pt-br/privacy"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://mystitchlab.com/uk/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mystitchlab.com/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mystitchlab.com/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mystitchlab.com/privacy"/>
+  </url>
+  <url><loc>https://mystitchlab.com/pt-br/privacy</loc><lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mystitchlab.com/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mystitchlab.com/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mystitchlab.com/pt-br/privacy"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://mystitchlab.com/uk/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mystitchlab.com/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mystitchlab.com/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mystitchlab.com/privacy"/>
+  </url>
+  <url><loc>https://mystitchlab.com/uk/privacy</loc><lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mystitchlab.com/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mystitchlab.com/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mystitchlab.com/pt-br/privacy"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://mystitchlab.com/uk/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mystitchlab.com/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mystitchlab.com/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mystitchlab.com/privacy"/>
+  </url>
+  <url><loc>https://mystitchlab.com/ru/privacy</loc><lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mystitchlab.com/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mystitchlab.com/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mystitchlab.com/pt-br/privacy"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://mystitchlab.com/uk/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mystitchlab.com/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mystitchlab.com/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mystitchlab.com/privacy"/>
+  </url>
+  <url><loc>https://mystitchlab.com/de/privacy</loc><lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mystitchlab.com/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mystitchlab.com/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mystitchlab.com/pt-br/privacy"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://mystitchlab.com/uk/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mystitchlab.com/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mystitchlab.com/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mystitchlab.com/privacy"/>
+  </url>
 </urlset>
