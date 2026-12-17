@@ -1,0 +1,12 @@
+{
+  "name": "Stitch Lab",
+  "short_name": "Stitch Lab",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#F6F2EA",
+  "theme_color": "#F6F2EA",
+  "icons": [
+    { "src": "/img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
